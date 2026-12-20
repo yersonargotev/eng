@@ -1,0 +1,25 @@
+# eng
+
+## Skill `start`: la puerta de entrada al flujo de Matt Pocock
+
+[`skills/start`](skills/start/SKILL.md) guía a alguien que nunca ha usado las [skills de Matt Pocock](https://github.com/mattpocock/skills) desde "quiero crear una app" hasta el flujo completo:
+
+1. Revisa el terreno: repo git, remoto, skills instaladas, setup hecho, trabajo a medias.
+2. Arregla lo que falte, pidiendo permiso: instalar las skills, `git init` con commit inicial, crear el repo en GitHub, correr `/setup-matt-pocock-skills`.
+3. Retoma un mapa de Wayfinder o una spec con tickets abiertos, si los hay.
+4. Elige el on-ramp en lenguaje llano: `/grill-with-docs` por defecto, `/wayfinder` solo para esfuerzos difusos de muchas sesiones, `/diagnosing-bugs` o `/triage`.
+5. Tras un sí, lanza el on-ramp él mismo y ofrece cada paso siguiente: prototipos, `/to-spec`, `/to-tickets`, `/implement`, `/retro`.
+
+Es model-invoked: el agente la usa solo cuando el usuario pide construir o arreglar algo. Para las skills de Matt que son user-invoked, el sí del usuario cuenta como invocación y el agente lee su `SKILL.md` y la sigue.
+
+### Instalar
+
+Primero las skills de Matt (ver [INSTALL.md](skills/start/INSTALL.md) para cada agente). Luego esta:
+
+```bash
+npx skills@latest add yersonargotev/eng -a <agente>   # claude-code, codex, pi, cursor...
+```
+
+En Claude Code también como plugin: `/plugin marketplace add yersonargotev/eng` y `/plugin install start@yersonargotev`.
+
+Opcional: pega [templates/agents-block.md](templates/agents-block.md) en el `CLAUDE.md` o `AGENTS.md` del proyecto para que el agente la use siempre al empezar trabajo.

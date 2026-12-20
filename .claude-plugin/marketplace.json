@@ -1,0 +1,14 @@
+{
+  "name": "yersonargotev",
+  "owner": { "name": "Yerson Argote" },
+  "description": "Entry skill for Matt Pocock's skills flow.",
+  "plugins": [
+    {
+      "name": "start",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Front door to Matt Pocock's skills flow.",
+      "category": "engineering"
+    }
+  ]
+}

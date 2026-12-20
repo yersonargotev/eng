@@ -1,0 +1,8 @@
+{
+  "name": "start",
+  "version": "0.1.0",
+  "description": "Front door to Matt Pocock's skills flow: checks the repo and setup, then picks the right on-ramp in plain words.",
+  "repository": "https://github.com/yersonargotev/eng",
+  "license": "MIT",
+  "skills": ["./skills/start"]
+}
