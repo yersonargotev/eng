@@ -15,6 +15,8 @@ Most of Matt's skills are user-invoked (`disable-model-invocation: true`), so th
 find .claude .agents ~/.claude ~/.agents ~/.codex ~/.pi -path '*/<skill-name>/SKILL.md' 2>/dev/null | head -1
 ```
 
+When the lookup finds nothing and `packy` is on the PATH, fetch it from the catalog instead: `packy get skill matty:<skill-name> --surface <agents|claude> --json`, then read the returned `entry_document` under `resource_root`.
+
 Read that `SKILL.md` and follow it from the top. When it says "call the Skill tool with X", use the Skill tool when X is in your list and this same lookup when it isn't. When the user types the command themselves, that works too.
 
 ## 1. Survey the ground
@@ -23,7 +25,7 @@ These are facts: look them up yourself, ask nothing.
 
 - **Repo**: `git rev-parse --show-toplevel` succeeds, with at least one commit (`git rev-parse HEAD`)?
 - **Remote**: `git remote -v` names a GitHub or GitLab host?
-- **Skills**: does the lookup above find `setup-matt-pocock-skills/SKILL.md`?
+- **Skills**: does the lookup above find `setup-matt-pocock-skills/SKILL.md`, or does `packy get skill matty:setup-matt-pocock-skills` return it?
 - **Setup**: does `docs/agents/issue-tracker.md` exist, and does `CLAUDE.md` or `AGENTS.md` carry an `## Agent skills` section?
 - **In flight**: an open wayfinder map (on GitHub, `gh issue list --label wayfinder:map`; locally, a `.scratch/*/map.md` with an issue file not marked resolved), or a spec with tickets still open (on GitHub, open issues that reference a spec issue; locally, a `.scratch/*/spec.md` beside issue files not marked done).
 

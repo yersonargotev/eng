@@ -12,7 +12,18 @@
 
 Es model-invoked: el agente la usa solo cuando el usuario pide construir o arreglar algo. Para las skills de Matt que son user-invoked, el sí del usuario cuenta como invocación y el agente lee su `SKILL.md` y la sigue.
 
-### Instalar
+### Instalar con Packy
+
+`start` vive en el Pack `argote` del [catálogo de Packy](https://github.com/yersonargotev/packy-catalog), junto a las skills de Matt en el Pack `matty`:
+
+```bash
+packy catalog refresh
+packy install matty --surface claude --dry-run   # o --surface agents
+packy install matty --surface claude
+packy install argote --surface claude --resource skill:start
+```
+
+### Instalar sin Packy
 
 Primero las skills de Matt (ver [INSTALL.md](skills/start/INSTALL.md) para cada agente). Luego esta:
 
@@ -21,5 +32,7 @@ npx skills@latest add yersonargotev/eng -a <agente>   # claude-code, codex, pi, 
 ```
 
 En Claude Code también como plugin: `/plugin marketplace add yersonargotev/eng` y `/plugin install start@yersonargotev`.
+
+Más contexto: [investigación](docs/investigacion-harness.md) y [prueba con una app de lavandería](docs/prueba-lavanderia.md).
 
 Opcional: pega [templates/agents-block.md](templates/agents-block.md) en el `CLAUDE.md` o `AGENTS.md` del proyecto para que el agente la use siempre al empezar trabajo.

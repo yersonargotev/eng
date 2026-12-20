@@ -4,6 +4,7 @@ Pick the line for the agent you are running in. Use one install method per agent
 
 | Agent | Command |
 | --- | --- |
+| Any agent, with [Packy](https://github.com/yersonargotev/packy) | `packy install matty --surface claude` (or `--surface agents`) inside the project; `--dry-run` first to preview |
 | Claude Code | `claude plugin install mattpocock-skills@claude-plugins-official` |
 | Codex | `codex plugin marketplace add mattpocock/skills` then `codex plugin add mattpocock-skills@mattpocock` |
 | GitHub Copilot (CLI) | `copilot plugin marketplace add mattpocock/skills` then `copilot plugin install mattpocock-skills@mattpocock` |
